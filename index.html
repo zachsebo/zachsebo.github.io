@@ -1,80 +1,153 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="The professional website of Zachary Sebo.">
-    <meta name="author" content="Zach Sebo">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zachary Sebo</title>
+<meta name="description" content="Zachary Sebo is an Assistant Professor at the University of Kansas Medical Center, where he leads the Sebo Lab studying how mitochondria shape metabolism across the body.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://zacharysebo.com/">
+<meta property="og:title" content="Zachary Sebo">
+<meta property="og:description" content="Assistant Professor at the University of Kansas Medical Center. Leads the Sebo Lab, which studies how mitochondria shape metabolism across the body.">
+<meta property="og:url" content="https://zacharysebo.com/">
+<meta property="og:type" content="profile">
+<meta property="og:image" content="https://sebolaboratory.github.io/social-card.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Zachary Sebo","jobTitle":"Assistant Professor","affiliation":{"@type":"Organization","name":"University of Kansas Medical Center"},"url":"https://zacharysebo.com/","sameAs":["https://sebolaboratory.github.io/"]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a scientist's personal page; direct, confident, brief.
+   IDEA: the quieter sibling of the Sebo Lab site; same navy, cream and magenta, same mitochondrion.
+   PICTURE: the portrait, framed on the lab's navy, with a faint field of mitochondria behind.
+   COLOUR and TYPE: imaging navy, paper cream, magenta accent; Space Grotesk headings, IBM Plex Sans body.
+   LAYOUT: name and portrait, about, how I work, reading list, footer. */
+:root{color-scheme:light dark;--bg:light-dark(#F7F5F0,#0F1623);--ink:light-dark(#1B2A41,#ECE8DF);--mute:light-dark(#4B5563,#A7B0BD);--line:light-dark(rgba(27,42,65,.14),rgba(236,232,223,.14));--acc:light-dark(#B8284F,#FF7A9A);--navy:#1B2A41;--deep:#0B1320;--cream:#F4F1EA;--mag:#E5446D}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 'IBM Plex Sans',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Space Grotesk',system-ui,sans-serif;font-weight:500;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.4vw,38px);letter-spacing:-.4px}
+a{color:var(--acc)}a:hover{text-decoration-thickness:2px}
+a:focus-visible{outline:3px solid var(--mag);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1040px;margin:0 auto}
+.band{padding:clamp(48px,7vw,88px) max(5vw,18px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
 
-    <link rel="icon" href="img/mitochondria2.svg">
+<style>
+.hero{position:relative;background:var(--navy);color:var(--cream);padding:clamp(40px,6vw,80px) max(5vw,18px);overflow:hidden}
+.hero .field{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hg{position:relative;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:32px 64px;align-items:center}
+.hero h1{font-size:clamp(44px,6.5vw,72px);letter-spacing:-1.5px}
+.role{margin:16px 0 0;font-size:17px;color:#C9CFD9;line-height:1.5}
+.lead{margin:24px 0 0;font-size:19px;color:#E4E7EC;max-width:36ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 20px;border-radius:999px;font-weight:500;font-size:16px;text-decoration:none}
+.btn svg{width:30px;height:18px;flex:none}
+.btn.p{background:var(--cream);color:var(--navy)}.btn.p:hover{background:#fff}
+.btn.s{border:1.5px solid rgba(244,241,234,.5);color:var(--cream)}.btn.s:hover{border-color:var(--cream)}
+.portrait{justify-self:end;width:100%;max-width:340px;aspect-ratio:480/563;border-radius:20px;object-fit:cover;background:#3a3d30;box-shadow:0 24px 60px -24px rgba(0,0,0,.6)}
+@media(max-width:760px){.hg{grid-template-columns:minmax(0,1fr)}.portrait{justify-self:start;max-width:240px;grid-row:1}}
+</style>
+<header class="hero">
+<svg class="field" viewBox="0 0 1000 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs><path id="m" d="M36 68A32 32 0 0 1 36 4H38V40a4 4 0 0 0 8 0V4H62V40a4 4 0 0 0 8 0V4H84A32 32 0 0 1 84 68H82V32a4 4 0 0 0 -8 0V68H58V32a4 4 0 0 0 -8 0V68Z"/></defs>
+<g fill="none" stroke-linejoin="round" stroke-width="2">
+<use href="#m" vector-effect="non-scaling-stroke" transform="translate(30 40) rotate(-16) scale(.8)" stroke="#F4F1EA" opacity=".12"/>
+<use href="#m" vector-effect="non-scaling-stroke" transform="translate(420 30) rotate(10) scale(.6)" stroke="#F4F1EA" opacity=".1"/>
+<use href="#m" vector-effect="non-scaling-stroke" transform="translate(560 420) rotate(-8) scale(.9)" stroke="#E5446D" opacity=".35"/>
+<use href="#m" vector-effect="non-scaling-stroke" transform="translate(80 430) rotate(22) scale(.7)" stroke="#F4F1EA" opacity=".1"/>
+<use href="#m" vector-effect="non-scaling-stroke" transform="translate(900 60) rotate(30) scale(.7)" stroke="#F4F1EA" opacity=".12"/>
+<use href="#m" vector-effect="non-scaling-stroke" transform="translate(320 300) rotate(-24) scale(.5)" stroke="#F4F1EA" opacity=".08"/>
+</g>
+</svg>
+<div class="wrap hg">
+<div>
+<h1>Zachary Sebo</h1>
+<p class="role">Assistant Professor of Geriatric Medicine and of Pharmacology, Toxicology &amp; Therapeutics<br>University of Kansas Medical Center</p>
+<p class="lead">I study how mitochondria in individual tissues shape metabolism across the whole body.</p>
+<div class="cta">
+<a class="btn p" href="https://sebolaboratory.github.io/"><svg viewBox="0 0 120 72" aria-hidden="true"><path d="M36 68A32 32 0 0 1 36 4H38V40a4 4 0 0 0 8 0V4H62V40a4 4 0 0 0 8 0V4H84A32 32 0 0 1 84 68H82V32a4 4 0 0 0 -8 0V68H58V32a4 4 0 0 0 -8 0V68Z" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round"/></svg>Visit the Sebo Lab</a>
+<a class="btn s" href="mailto:zsebo@kumc.edu">zsebo@kumc.edu</a>
+</div>
+</div>
+<img class="portrait" src="https://sebolaboratory.github.io/headshot.svg" width="480" height="563" alt="Portrait of Zachary Sebo">
+</div>
+</header>
 
-    <title>Zachary Sebo | Home</title> <link href="css/bootstrap.min.css" rel="stylesheet">
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:20px 64px}
+.two p{margin:0 0 18px;max-width:62ch}
+.two p:last-child{margin-bottom:0}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="about">
+<div class="wrap two">
+<h2>About</h2>
+<div>
+<p>I lead the <a href="https://sebolaboratory.github.io/">Sebo Lab</a> at the University of Kansas Medical Center, where I am also a member of the Landon Center on Aging. We study how mitochondria in specific tissues make and break down metabolites, and how that work shapes physiology, aging and disease throughout the body. Our current focus is the intestine, and two of its jobs in particular: producing citrulline for the rest of the body and clearing hydrogen sulfide made by gut microbes.</p>
+<p>Before starting the lab in 2026, I was a postdoctoral fellow with Navdeep Chandel at Northwestern University, where my colleagues and I showed that metformin lowers blood glucose by inhibiting mitochondrial complex I in the intestine. I did my PhD at Yale with Matthew Rodeheffer, studying how fat tissue forms and how fat distribution is set early in life.</p>
+</div>
+</div>
+</section>
 
-    <link href="css/zachary-sebo-website.css" rel="stylesheet">
-  </head>
+<style>
+.alt{background:light-dark(#EEEAE1,#131C2B)}
+.rules{list-style:none;margin:0;padding:0}
+.rules li{padding:20px 0;border-top:1px solid var(--line)}
+.rules li:first-child{border-top:0;padding-top:0}
+.rules h3{font-size:20px;margin-bottom:6px}
+.rules p{margin:0;color:var(--mute);max-width:60ch}
+</style>
+<section class="band alt" id="approach">
+<div class="wrap two">
+<h2>How I work</h2>
+<ul class="rules">
+<li><h3>Choose the problem carefully</h3><p>A good problem matters broadly and can actually be solved. Many of the most important decisions in a project happen before the first experiment.</p></li>
+<li><h3>Test the core idea early</h3><p>The fastest route to understanding is an experiment that could prove the main hypothesis wrong. Surprises are useful; they expose what the model got wrong.</p></li>
+<li><h3>Look for causes</h3><p>Correlations point to where to look. Causal experiments show what is actually happening.</p></li>
+</ul>
+</div>
+</section>
 
-  <body>
+<style>
+.reads{list-style:none;margin:0;padding:0}
+.reads li{padding:18px 0;border-top:1px solid var(--line)}
+.reads li:first-child{border-top:0;padding-top:0}
+.reads a{font:500 19px/1.3 'Space Grotesk',sans-serif;color:var(--ink);text-decoration:none}
+.reads a:hover{text-decoration:underline}
+.by{display:block;margin-top:2px;font-size:15px;color:var(--mute)}
+.reads p{margin:6px 0 0;font-size:16px;max-width:60ch}
+</style>
+<section class="band" id="reading">
+<div class="wrap two">
+<h2>Reading I return to</h2>
+<ul class="reads">
+<li><a href="https://doi.org/10.1086/392759">Thinking about mechanisms</a><span class="by">Machamer, Darden and Craver · Philosophy of Science, 2000</span><p>A clear account of what a biological mechanism is, at any level of organization.</p></li>
+<li><a href="https://www.cell.com/cell/fulltext/S0092-8674(24)00304-0">Problem choice and decision trees in science and engineering</a><span class="by">Michael Fischbach · Cell, 2024</span><p>On picking what to work on, and thinking strategically once you have.</p></li>
+<li><a href="https://www.nature.com/articles/2151441a0">The making of a scientist</a><span class="by">Hans Krebs · Nature, 1967</span><p>Mentors, colleagues and uninterrupted time as the raw materials of good science.</p></li>
+<li><a href="https://www.nature.com/articles/nrc.2017.32">Common pitfalls in preclinical cancer target validation</a><span class="by">William Kaelin · Nature Reviews Cancer, 2017</span><p>A practical guide to designing experiments that actually test causation.</p></li>
+<li><a href="https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.0010006">“Antedisciplinary” science</a><span class="by">Sean Eddy · PLoS Computational Biology, 2005</span><p>A case for following the question rather than the boundaries of a field.</p></li>
+</ul>
+</div>
+</section>
 
-    <div class="centered-body">
-      <div class="container">
+<style>
+.foot{background:var(--navy);color:#C9CFD9;padding:32px max(5vw,18px)}
+.fg{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 28px;font-size:15px}
+.fg a{color:var(--cream)}
+.fg p{margin:0}
+</style>
+<footer class="foot">
+<div class="wrap fg">
+<p>Zachary Sebo · <a href="mailto:zsebo@kumc.edu">zsebo@kumc.edu</a></p>
+<p><a href="https://sebolaboratory.github.io/">Sebo Lab</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/?term=Zachary+Sebo&amp;sort=date">Publications</a></p>
+</div>
+</footer>
 
-        <nav class="navbar navbar-expand-lg navbar-light">
-          <a class="navbar-brand" href="index.html">Zachary Sebo</a>
-          <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-          </button>
-          <div class="collapse navbar-collapse" id="navbarNav">
-            <ul class="navbar-nav ml-auto">
-              <li class="nav-item active"> <a class="nav-link" href="index.html">Home <span class="sr-only">(current)</span></a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="bio.html">Bio</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="scientific_approach.html">Scientific Approach</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="useful_literature.html">Useful Literature</a>
-              </li>
-            </ul>
-          </div>
-        </nav>
-        <div class="main-content"> <div class="row">
-            <div class="col">
-               <div class="subheadline">
-               
-              </div>
-            </div>
-          </div>
-          <div class="row">
-            <div class="col-md-4">
-              <div class="headshot-image">
-                <img src="img/Northwestern_headshot_2023_not_airbrushed.jpg" alt="Zachary Sebo"
-                class="img-fluid rounded ml-3 mb-3">
-              </div>
-            </div>
-            <div class="col-md-8">
-              <p>I am a postdoctoral fellow in the <a href="https://www.chandellab.com/" target="_blank">Chandel Lab</a> at Northwestern University.</p>
-              <p><b>The overarching goal of my research is to gain a molecular understanding of human metabolism, with special emphasis on identifying new therapeutic strategies that enhance overall health and resilience.</b> Ongoing work involves extensive mechanism of action studies on metformin and berberine, which are poorly understood small molecules that modulate mitochondrial function and lower blood glucose levels. I also have a deep interest in the molecular basis of fitness, particularly as it pertains to disease prevention and treatment.</p>
-
-              <p>Although exercise is known to provide major health benefits, the underlying mechanisms remain obscure. I am analyzing public omics datasets from human studies to identify candidate drivers of exercise adaptations. Through this work, I aim to inform the development of next-generation therapies for chronic metabolic disorders and other age-related conditions. 
-              </p>
-
-              <p>Please feel free to contact me with general inquiries or collaboration ideas at zachary.sebo@northwestern.edu. 
-              </p>
-              </div>
-          </div>
-
-          <div class="row">
-            <div class="col">
-              <hr>
-            </div>
-          </div>
-
-        </div>
-        </div> </div> <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
-    <script>window.jQuery || document.write('<script src="../../assets/js/vendor/jquery-slim.min.js"><\/script>')</script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.11.0/umd/popper.min.js" integrity="sha384-b/U6ypiBEHpOf/4+1nzFpr53nxSS+GLCkfwBdFNTxtclqqenISfwAzpKaMNFNmj4" crossorigin="anonymous"></script>
-    <script src="js/bootstrap.min.js"></script>
-  </body>
+</body>
 </html>
